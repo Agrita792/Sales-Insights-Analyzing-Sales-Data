@@ -1,4 +1,4 @@
-## Sales Insights: Analyzing Sales Data
+## Regional Business Performance Analysis
 
 Developed an end-to-end sales analytics project using Python to uncover business insights from a retail sales dataset. Performed data cleaning, preprocessing, and exploratory data analysis (EDA) using Pandas, Matplotlib, and Seaborn. Analyzed monthly sales trends, product-wise performance, customer distribution, and city-level sales patterns through interactive visualizations. Identified top-performing products, peak sales periods, and high-revenue locations to support data-driven decision-making. The project demonstrates practical skills in data analysis, business intelligence, data visualization, and transforming raw sales data into actionable insights.
 
